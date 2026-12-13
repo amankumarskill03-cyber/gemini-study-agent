@@ -10,3 +10,7 @@ A lightweight Python AI assistant built with the **Google GenAI SDK** (`gemini-2
 1. Install the Google GenAI SDK:
    ```bash
    pip install google-genai
+2. Set your Gemini API key:
+export GEMINI_API_KEY="your-api-key-here"
+3.Run
+python agent.py
